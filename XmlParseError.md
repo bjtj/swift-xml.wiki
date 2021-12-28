@@ -21,7 +21,7 @@ case parseFailed(reason: String)
 ### `unexpectedEos`
 
 ``` swift
-case unexpectedEos
+case unexpectedEos(reason: String)
 ```
 
 ### `unwrapFailed`
